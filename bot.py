@@ -292,6 +292,8 @@ def main():
     app.add_handler(CommandHandler("reset", reset))
     app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, handle_message))
     print("Бот запущен...")
+    import time
+    time.sleep(3)
     app.run_polling(drop_pending_updates=True)
 
 
